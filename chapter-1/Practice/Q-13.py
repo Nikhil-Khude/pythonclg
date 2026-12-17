@@ -1,10 +1,10 @@
-def max_num(*numbers):
+def get_max(*numbers):
     if len(numbers)==0:
         return None
     largest=numbers[0]
-    for n in numbers:
-        if n> largest:
-            largest=n
-            
+    for i in numbers:
+        if i>largest:
+            largest=i
     return largest
-print(max_num(3, 12, 32, 9, 21))
+
+print(get_max(3, 12, 32, 9, 21,98))
